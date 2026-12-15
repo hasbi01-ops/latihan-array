@@ -1,0 +1,23 @@
+package latihan;
+import java.util.Scanner;
+public class latihan {
+    public static void main(String[] args) {
+       Scanner in = new Scanner(System.in);
+       int[] nilai = new int[5];
+
+       for (int i = 0; i < nilai.length; i++) {
+        System.out.print("Nilai ke-" + (i + 1) + " : ");
+        nilai[i] = in.nextInt();
+        } 
+        int jumlah = 0;
+        for (int i = 0; i < nilai.length; i++) {
+            jumlah += nilai[i];
+        }
+        
+        double rata = (double) jumlah / nilai.length;
+
+        System.out.println("jumlah = "+jumlah);
+        System.out.println("rata rata = "+rata);
+    }
+    
+}
